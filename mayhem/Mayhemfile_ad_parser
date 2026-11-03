@@ -1,0 +1,6 @@
+project: savantenvs/btstack
+target: ad_parser
+cmds:
+  - cmd: /mayhem/fuzz_ad_parser
+    libfuzzer: true
+    timeout: 5

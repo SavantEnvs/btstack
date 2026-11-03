@@ -1,0 +1,6 @@
+project: savantenvs/btstack
+target: obex_iterator
+cmds:
+  - cmd: /mayhem/fuzz_obex_iterator
+    libfuzzer: true
+    timeout: 5

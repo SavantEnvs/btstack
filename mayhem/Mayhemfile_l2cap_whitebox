@@ -1,0 +1,6 @@
+project: savantenvs/btstack
+target: l2cap_whitebox
+cmds:
+  - cmd: /mayhem/fuzz_l2cap_whitebox
+    libfuzzer: true
+    timeout: 5

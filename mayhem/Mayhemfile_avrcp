@@ -1,0 +1,6 @@
+project: savantenvs/btstack
+target: avrcp
+cmds:
+  - cmd: /mayhem/fuzz_avrcp
+    libfuzzer: true
+    timeout: 5

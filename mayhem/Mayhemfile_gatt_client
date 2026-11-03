@@ -1,0 +1,6 @@
+project: savantenvs/btstack
+target: gatt_client
+cmds:
+  - cmd: /mayhem/fuzz_gatt_client
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,6 @@
+project: savantenvs/btstack
+target: hci_transport_h4
+cmds:
+  - cmd: /mayhem/fuzz_hci_transport_h4
+    libfuzzer: true
+    timeout: 5

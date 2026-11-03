@@ -1,0 +1,16 @@
+# <test/ dir> <CppUTest binaries built by that dir's Makefile into build-asan/>
+ad_parser ad_parser_test
+att_db att_db_util_test att_db_test
+base64 base64_decoder_test
+btstack_util btstack_util_test
+hfp hfp_at_parser_test hfp_ag_client_test hfp_hf_client_test hfp_hf_vra_test hfp_ag_vra_test cvsd_plc_test hfp_link_settings_test
+sdp sdp_record_builder sdp_server_test
+avdtp_util avdtp_util_test avdtp_acceptor_test codec_serialization_test a2dp_test avrcp_media_item_iterator_test avrcp_browsing_target_test
+linked_list btstack_linked_list_test
+ring_buffer btstack_ring_buffer_test
+des_iterator des_iterator_test
+hid_parser hid_parser_test
+chunk_buffer chunk_buffer_test
+btstack-event btstack_event_test
+obex obex_message_builder_test obex_parser_test
+gatt_client gatt_client_test le_central

@@ -1,0 +1,6 @@
+project: savantenvs/btstack
+target: hci
+cmds:
+  - cmd: /mayhem/fuzz_hci
+    libfuzzer: true
+    timeout: 5

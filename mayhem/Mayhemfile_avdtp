@@ -1,0 +1,6 @@
+project: savantenvs/btstack
+target: avdtp
+cmds:
+  - cmd: /mayhem/fuzz_avdtp
+    libfuzzer: true
+    timeout: 5

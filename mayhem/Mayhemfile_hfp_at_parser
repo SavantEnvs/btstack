@@ -1,0 +1,6 @@
+project: savantenvs/btstack
+target: hfp_at_parser
+cmds:
+  - cmd: /mayhem/fuzz_hfp_at_parser
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,6 @@
+project: savantenvs/btstack
+target: l2cap
+cmds:
+  - cmd: /mayhem/fuzz_l2cap
+    libfuzzer: true
+    timeout: 5
